@@ -1,0 +1,25 @@
+# ==============================
+# Yaku — Dependencias de Python
+# ==============================
+
+# Deep Learning
+torch
+torchvision
+
+# Detección de objetos
+ultralytics
+
+# Visión por computadora
+opencv-python
+
+# Procesamiento de imágenes
+Pillow
+
+# Machine Learning / Métricas
+scikit-learn
+
+# Computación numérica
+numpy
+
+# Interfaz de cámara (solo Raspberry Pi)
+# picamera2
